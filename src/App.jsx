@@ -2,7 +2,9 @@ import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import AppShell from './components/AppShell';
 import { useAuth } from './features/auth/AuthContext';
 import LoginPage from './pages/LoginPage';
+import LokasiPage from './pages/LokasiPage';
 import NotFoundPage from './pages/NotFoundPage';
+import TeknisiPage from './pages/TeknisiPage';
 
 function ProtectedRoute({ children }) {
   const { isAuthenticated } = useAuth();
@@ -37,6 +39,8 @@ export default function App() {
             </div>
           }
         />
+        <Route path="lokasi" element={<LokasiPage />} />
+        <Route path="teknisi" element={<TeknisiPage />} />
         <Route path="*" element={<NotFoundPage />} />
       </Route>
       <Route path="*" element={<Navigate to="/" replace />} />
