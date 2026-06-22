@@ -1,6 +1,7 @@
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import AppShell from './components/AppShell';
 import { useAuth } from './features/auth/AuthContext';
+import AparPage from './pages/AparPage';
 import LoginPage from './pages/LoginPage';
 import LokasiPage from './pages/LokasiPage';
 import NotFoundPage from './pages/NotFoundPage';
@@ -39,6 +40,7 @@ export default function App() {
             </div>
           }
         />
+        <Route path="apar" element={<AparPage />} />
         <Route path="lokasi" element={<LokasiPage />} />
         <Route path="teknisi" element={<TeknisiPage />} />
         <Route path="*" element={<NotFoundPage />} />

@@ -580,6 +580,33 @@ a {
   white-space: nowrap;
 }
 
+.toolbar--filters {
+  justify-content: flex-start;
+}
+
+.toolbar--filters .toolbar__count {
+  margin-left: auto;
+}
+
+.filter-select {
+  display: flex;
+  min-height: 42px;
+  align-items: center;
+  gap: 8px;
+  padding: 0 10px;
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+  color: #667085;
+  background: #fff;
+}
+
+.filter-select select {
+  border: 0;
+  outline: 0;
+  color: #344054;
+  background: transparent;
+}
+
 .table-wrapper {
   overflow-x: auto;
 }
@@ -623,6 +650,19 @@ a {
   display: block;
 }
 
+.inline-detail {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 180px;
+}
+
+.muted-text {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
 .cell-title strong {
   color: var(--navy);
   font-size: 13px;
@@ -661,6 +701,16 @@ a {
 .badge--neutral {
   color: #475467;
   background: #f2f4f7;
+}
+
+.badge--danger {
+  color: #b42318;
+  background: #fef3f2;
+}
+
+.badge--warning {
+  color: #b54708;
+  background: #fffaeb;
 }
 
 .modal-backdrop {
@@ -827,6 +877,10 @@ a {
   .toolbar {
     align-items: stretch;
     flex-direction: column;
+  }
+
+  .toolbar--filters .toolbar__count {
+    margin-left: 0;
   }
 
   .form-grid {
